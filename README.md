@@ -4,6 +4,8 @@
 
 **Prototype / 原型阶段** · SwiftUI + SceneKit + Core Motion + WatchConnectivity · MIT
 
+[![Build](https://github.com/Mars-1010/snowglobe-watch/actions/workflows/check.yml/badge.svg)](https://github.com/Mars-1010/snowglobe-watch/actions/workflows/check.yml)
+
 ![浏览器玩法预览实机画面](docs/images/gameplay.jpg)
 
 ## 现在就玩
@@ -43,7 +45,7 @@ python3 Scripts/preview.py
 
 - 已通过所有 Swift 源码语法解析、共享通信协议的编译与可执行检查、JavaScript 语法检查。
 - 浏览器 WebGL 真实运行已检查移动、撞树、三份礼物、三次神秘树碰撞、隐藏小屋、完成提示、暂停、继续、重置，以及手机尺寸布局。
-- **制作本原型的机器未安装完整 Xcode，因此尚未完成 iOS / watchOS SDK 编译、模拟器运行、签名安装或真机通信验证。** 不能将语法通过视为 App 构建通过。
+- **已通过 GitHub Actions 的完整 iOS / watchOS 模拟器 SDK 未签名构建。** [查看首版构建记录](https://github.com/Mars-1010/snowglobe-watch/actions/runs/46667714667)。制作本原型的机器未安装完整 Xcode，尚未在模拟器内运行，也未完成签名安装或真机通信验证。
 - SceneKit 用于快速验证 iPhone 原型。Apple 已在新 SDK 中弃用 SceneKit；后续正式渲染实现应评估迁移 RealityKit。手表只运行控制界面和传感器采样，不渲染 3D 世界。
 - 当前没有 Mac 原生接收器、联网多人、音效或跨设备存档。
 
@@ -72,7 +74,7 @@ xcodebuild -project Snowglobe.xcodeproj -scheme Snowglobe \
   CODE_SIGNING_ALLOWED=NO build
 ```
 
-GitHub Actions 已配置以上检查与未签名构建，首次上传后可查看实际 SDK 编译结果。
+GitHub Actions 会执行以上检查与未签名构建，实际结果见仓库的 Actions 页面。
 
 ## 下一步
 
