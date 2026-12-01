@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#193e3b">
+  <title>Snowglobe · 雪球漫游</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="scene" aria-label="可操控的三维雪林地图"></div>
+  <div class="vignette"></div>
+  <header class="masthead">
+    <a class="brand" href="./index.html" aria-label="雪球漫游首页"><span class="brand-mark">✳</span><span>snowglobe<small>雪球漫游</small></span></a>
+    <div class="preview-pill"><span></span>玩法预览 · 键盘 / 拖动操控</div>
+    <div class="top-actions"><button id="pause" class="icon-button" aria-label="暂停游戏" title="暂停游戏">Ⅱ</button><button id="reset" class="icon-button" aria-label="重新开始" title="重新开始">↺</button></div>
+  </header>
+
+  <section id="intro" class="intro">
+    <div class="eyebrow">A LITTLE WINTER WONDER</div>
+    <h1>把冬天，<br>滚成惊喜。</h1>
+    <p>一颗雪球，一片藏着秘密的森林。<br>撞一撞树，看看冬天会送你什么。</p>
+    <button id="start" class="primary-button">开始漫游 <span>↗</span></button>
+    <div class="intro-note"><span>⌘</span> 方向键 / WASD 移动 · 空格刹车</div>
+  </section>
+
+  <section class="quest-panel" aria-label="探索进度">
+    <div class="quest-heading"><span class="tiny-star">✦</span><span>雪林里的小事</span><span id="chapter">01 / 初雪</span></div>
+    <div class="quest-row"><span class="quest-icon gift-icon">◇</span><span><strong>找回冬日礼物</strong><small>撞击挂着彩带的树</small></span><b id="gift-count">0 / 3</b></div>
+    <div class="quest-row"><span class="quest-icon">✧</span><span><strong>敲醒神秘老树</strong><small>金色树冠里藏着一扇门</small></span><b id="secret-count">0 / 3</b></div>
+    <button id="guide" class="guide-button"><span>✧</span><span id="guide-label">追随萤火，寻找彩蛋</span><span>→</span></button>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"><span>✦</span><span id="toast-text">轻推雪球，去拜访第一棵树。</span></div>
+  <div class="bottom-caption"><span id="motion-label">等待漫游</span><i></i><span id="size-label">雪球 70 cm</span></div>
+
+  <div class="controls">
+    <div class="joystick-wrap"><div id="joystick" aria-label="拖动控制雪球方向" role="application"><div class="joystick-ring"></div><div id="joystick-knob"></div></div><span>轻推方向</span></div>
+    <button id="brake" class="brake-button" aria-label="按住刹车"><span>Ⅱ</span><small>按住刹车</small></button>
+  </div>
+
+  <section id="pause-overlay" class="modal hidden" aria-label="暂停菜单"><div class="modal-card"><div class="eyebrow">TAKE A LITTLE BREATH</div><h2>雪林在等你。</h2><p>让雪球休息一下，再继续发现惊喜。</p><button id="resume" class="primary-button">继续漫游 <span>→</span></button></div></section>
+  <section id="finish-overlay" class="modal hidden" aria-label="探索完成"><div class="modal-card"><div class="finish-star">✧</div><div class="eyebrow">A WINTER WELL SPENT</div><h2>你找到了冬天的家。</h2><p>三份礼物、一扇秘密之门，<br>和一段属于你的雪地足迹。</p><button id="continue" class="primary-button">再逛一会儿 <span>→</span></button><button id="again" class="text-button">重新探索</button></div></section>
+  <div id="error" class="error hidden" role="alert"></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2987C1D292CABF5F0D43615D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2E19763AE9698F3DEF8AEDB7 /* Foundation.framework */; };
+		41579A40B7B4F7418733FE34 /* SnowglobeWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = E21BEE7AD31C69D88E40C666 /* SnowglobeWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4A0E3FB1A9C5295D1F191431 /* SnowglobeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 707EE89BDE1AFA05E901F9A9 /* SnowglobeApp.swift */; };
+		5091CCD4C882B934DFCC742F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 95EA7D80FEB4D5D67F630C19 /* Assets.xcassets */; };
+		52B56E9722B1CE203C02F1DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 480E1F14390D095F304D0142 /* Assets.xcassets */; };
+		82916B3AE13D131C89C3FE8A /* MotionPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC71B49650F1F96F7F2676E9 /* MotionPacket.swift */; };
+		A9CA99FA780F8CCE2E15848B /* SnowglobeWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C106856FBA5E82EDBCB3FE80 /* SnowglobeWatchApp.swift */; };
+		C420C5EC34066DD2FBF7E712 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 514E6A8F7FD2D2867C60CEB6 /* Foundation.framework */; };
+		D5FFA89612233E35DDFE4294 /* SnowglobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A0C758B424C56DD65C2A5D /* SnowglobeView.swift */; };
+		DA3079408B88F6BCFCBE9F8F /* MotionPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC71B49650F1F96F7F2676E9 /* MotionPacket.swift */; };
+		DB041953F10A5B33F461651B /* WatchBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE121237ED47E3186A2BFAD /* WatchBridge.swift */; };
+		E332A5748A59EF2343B1E3D4 /* SnowWorld.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6466274A51CFF7BEC165718F /* SnowWorld.swift */; };
+		EAB79567637E9439EF623A68 /* WatchControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4F175630EFAD990836833F1 /* WatchControlView.swift */; };
+		FE3CEB2A4D45BAEA57780D0A /* WatchMotionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975D5696D057820B21EFE27B /* WatchMotionController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		830D8DDAD0DB3F58DB5E598D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E24C6620B886A4456A69B582 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC2A8A540E081B91F102E519;
+			remoteInfo = SnowglobeWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		410044ED92EB8D73FA43D09B /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				41579A40B7B4F7418733FE34 /* SnowglobeWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2C180C0C7BCC32554F9292A3 /* Snowglobe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Snowglobe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E19763AE9698F3DEF8AEDB7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		3499AF145F3D5F5DDF67B023 /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; includeInIndex = 1; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>"; };
+		3F22A1DD4A3BD1270805D003 /* WatchApp-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "WatchApp-Info.plist"; sourceTree = "<group>"; };
+		480E1F14390D095F304D0142 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Resources/WatchApp/Assets.xcassets; sourceTree = "<group>"; };
+		514E6A8F7FD2D2867C60CEB6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		56A0C758B424C56DD65C2A5D /* SnowglobeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnowglobeView.swift; sourceTree = "<group>"; };
+		6466274A51CFF7BEC165718F /* SnowWorld.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnowWorld.swift; sourceTree = "<group>"; };
+		707EE89BDE1AFA05E901F9A9 /* SnowglobeApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnowglobeApp.swift; sourceTree = "<group>"; };
+		8A08100B3F4F88FDD021E0F9 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		95EA7D80FEB4D5D67F630C19 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Resources/iOSApp/Assets.xcassets; sourceTree = "<group>"; };
+		975D5696D057820B21EFE27B /* WatchMotionController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchMotionController.swift; sourceTree = "<group>"; };
+		A4F175630EFAD990836833F1 /* WatchControlView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchControlView.swift; sourceTree = "<group>"; };
+		AEE121237ED47E3186A2BFAD /* WatchBridge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchBridge.swift; sourceTree = "<group>"; };
+		C106856FBA5E82EDBCB3FE80 /* SnowglobeWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnowglobeWatchApp.swift; sourceTree = "<group>"; };
+		CC71B49650F1F96F7F2676E9 /* MotionPacket.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MotionPacket.swift; sourceTree = "<group>"; };
+		E21BEE7AD31C69D88E40C666 /* SnowglobeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnowglobeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7F5A10CF918EBDB138CB63C /* iOSApp-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "iOSApp-Info.plist"; sourceTree = "<group>"; };
+		F663A411CDEF4151A5A5BA4B /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		381A2E1100E683C77928EFE7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2987C1D292CABF5F0D43615D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B31233ED2EAEC1902E536C72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C420C5EC34066DD2FBF7E712 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		16E0BCC9C775E5EAB59BD795 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2C180C0C7BCC32554F9292A3 /* Snowglobe.app */,
+				E21BEE7AD31C69D88E40C666 /* SnowglobeWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1718501F7917909AE4923D12 /* iOSApp */ = {
+			isa = PBXGroup;
+			children = (
+				6466274A51CFF7BEC165718F /* SnowWorld.swift */,
+				707EE89BDE1AFA05E901F9A9 /* SnowglobeApp.swift */,
+				56A0C758B424C56DD65C2A5D /* SnowglobeView.swift */,
+				AEE121237ED47E3186A2BFAD /* WatchBridge.swift */,
+			);
+			name = iOSApp;
+			path = iOSApp;
+			sourceTree = "<group>";
+		};
+		18AE61B89E6C6ADF53EFE67F /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				514E6A8F7FD2D2867C60CEB6 /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		736075DBBBA3077BCF8E88D9 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				2E19763AE9698F3DEF8AEDB7 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		9AD967C73D9E35F8BFBBFAB7 = {
+			isa = PBXGroup;
+			children = (
+				16E0BCC9C775E5EAB59BD795 /* Products */,
+				C3C5053F3A65B8F6175109FD /* Frameworks */,
+				D3ECEC87271A2A852A87327C /* Shared */,
+				1718501F7917909AE4923D12 /* iOSApp */,
+				95EA7D80FEB4D5D67F630C19 /* Assets.xcassets */,
+				C13B782043962D5ED4362BE0 /* WatchApp */,
+				480E1F14390D095F304D0142 /* Assets.xcassets */,
+				9D45392AEDD9CE53CF39712D /* Configuration */,
+				F663A411CDEF4151A5A5BA4B /* README.md */,
+				8A08100B3F4F88FDD021E0F9 /* LICENSE */,
+				3499AF145F3D5F5DDF67B023 /* THIRD_PARTY_NOTICES.md */,
+			);
+			sourceTree = "<group>";
+		};
+		9D45392AEDD9CE53CF39712D /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				3F22A1DD4A3BD1270805D003 /* WatchApp-Info.plist */,
+				E7F5A10CF918EBDB138CB63C /* iOSApp-Info.plist */,
+			);
+			name = Configuration;
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		C13B782043962D5ED4362BE0 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				C106856FBA5E82EDBCB3FE80 /* SnowglobeWatchApp.swift */,
+				A4F175630EFAD990836833F1 /* WatchControlView.swift */,
+				975D5696D057820B21EFE27B /* WatchMotionController.swift */,
+			);
+			name = WatchApp;
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		C3C5053F3A65B8F6175109FD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				736075DBBBA3077BCF8E88D9 /* iOS */,
+				18AE61B89E6C6ADF53EFE67F /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D3ECEC87271A2A852A87327C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CC71B49650F1F96F7F2676E9 /* MotionPacket.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A679FB71CD047E9CD3D77318 /* Snowglobe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18B64D6AFE6EA18D951B378A /* Build configuration list for PBXNativeTarget "Snowglobe" */;
+			buildPhases = (
+				9DBB0D67EC42D0F33DFB8911 /* Sources */,
+				381A2E1100E683C77928EFE7 /* Frameworks */,
+				EC0B993423E7BBADB2D14ACD /* Resources */,
+				410044ED92EB8D73FA43D09B /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				68E2FD537737E097CAB79E02 /* PBXTargetDependency */,
+			);
+			name = Snowglobe;
+			productName = Snowglobe;
+			productReference = 2C180C0C7BCC32554F9292A3 /* Snowglobe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DC2A8A540E081B91F102E519 /* SnowglobeWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8AE6A4DF17C0F6C55C42AB20 /* Build configuration list for PBXNativeTarget "SnowglobeWatch" */;
+			buildPhases = (
+				7AC5040E3E0C662F9EC9C4C1 /* Sources */,
+				B31233ED2EAEC1902E536C72 /* Frameworks */,
+				6E11C3F6CF28F889E817BA5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SnowglobeWatch;
+			productName = SnowglobeWatch;
+			productReference = E21BEE7AD31C69D88E40C666 /* SnowglobeWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E24C6620B886A4456A69B582 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 9B9DCAABECABE30443013AC1 /* Build configuration list for PBXProject "Snowglobe" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 9AD967C73D9E35F8BFBBFAB7;
+			minimizedProjectReferenceProxies = 0;
+			productRefGroup = 16E0BCC9C775E5EAB59BD795 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A679FB71CD047E9CD3D77318 /* Snowglobe */,
+				DC2A8A540E081B91F102E519 /* SnowglobeWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E11C3F6CF28F889E817BA5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				52B56E9722B1CE203C02F1DF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC0B993423E7BBADB2D14ACD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5091CCD4C882B934DFCC742F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7AC5040E3E0C662F9EC9C4C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9CA99FA780F8CCE2E15848B /* SnowglobeWatchApp.swift in Sources */,
+				EAB79567637E9439EF623A68 /* WatchControlView.swift in Sources */,
+				FE3CEB2A4D45BAEA57780D0A /* WatchMotionController.swift in Sources */,
+				82916B3AE13D131C89C3FE8A /* MotionPacket.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9DBB0D67EC42D0F33DFB8911 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E332A5748A59EF2343B1E3D4 /* SnowWorld.swift in Sources */,
+				4A0E3FB1A9C5295D1F191431 /* SnowglobeApp.swift in Sources */,
+				D5FFA89612233E35DDFE4294 /* SnowglobeView.swift in Sources */,
+				DB041953F10A5B33F461651B /* WatchBridge.swift in Sources */,
+				DA3079408B88F6BCFCBE9F8F /* MotionPacket.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		68E2FD537737E097CAB79E02 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SnowglobeWatch;
+			target = DC2A8A540E081B91F102E519 /* SnowglobeWatch */;
+			targetProxy = 830D8DDAD0DB3F58DB5E598D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01EB95C2C1564BEE42977D44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configuration/iOSApp-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.snowglobe.game;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0B19CE8C2BCC80DA7761CCED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		174838D4230FF20A3A294744 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configuration/WatchApp-Info.plist";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.snowglobe.game.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		3FD6D16E3C282BBDF22A873E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configuration/WatchApp-Info.plist";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.snowglobe.game.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		A51D612664A491FAE269D082 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F44276379799A39C39977D16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Configuration/iOSApp-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.snowglobe.game;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18B64D6AFE6EA18D951B378A /* Build configuration list for PBXNativeTarget "Snowglobe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F44276379799A39C39977D16 /* Release */,
+				01EB95C2C1564BEE42977D44 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8AE6A4DF17C0F6C55C42AB20 /* Build configuration list for PBXNativeTarget "SnowglobeWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				174838D4230FF20A3A294744 /* Release */,
+				3FD6D16E3C282BBDF22A873E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9B9DCAABECABE30443013AC1 /* Build configuration list for PBXProject "Snowglobe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B19CE8C2BCC80DA7761CCED /* Debug */,
+				A51D612664A491FAE269D082 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E24C6620B886A4456A69B582 /* Project object */;
+}
