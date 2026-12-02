@@ -6,6 +6,8 @@
 
 [![Build](https://github.com/Mars-1010/snowglobe-watch/actions/workflows/check.yml/badge.svg)](https://github.com/Mars-1010/snowglobe-watch/actions/workflows/check.yml)
 
+按 [游戏开发流程](docs/game-plan.md) 分阶段推进：确定玩法 → 可玩原型 → 手感与美术 → 接入手表 → 测试发布。当前先确认核心玩法与首关范围，利用现有原型逐步试玩和迭代。
+
 ![浏览器玩法预览实机画面](docs/images/gameplay.jpg)
 
 ## 现在就玩
@@ -22,7 +24,7 @@ python3 Scripts/preview.py
 - 空格或「按住刹车」减速。
 - 撞挂彩带的三棵树，再滚过去拾取礼物。
 - 分三次撞击金色神秘树，打开隐藏小屋；带着礼物拜访小屋。
-- 「追随萤火，寻找彩蛋」可以辅助探索；仍然经过真实移动、碰撞和拾取。
+- 「追随萤火，寻找彩蛋」会自动操控雪球探索，经过真实移动、碰撞和拾取；体验操控手感时请手动游玩。
 - 右上角可暂停、继续或重新开始。
 
 **浏览器版本用于体验玩法，目前使用键盘／拖动操控。它尚未接入 Apple Watch，也不是原生 iPhone App 的运行截图。**
@@ -45,7 +47,7 @@ python3 Scripts/preview.py
 
 - 已通过所有 Swift 源码语法解析、共享通信协议的编译与可执行检查、JavaScript 语法检查。
 - 浏览器 WebGL 真实运行已检查移动、撞树、三份礼物、三次神秘树碰撞、隐藏小屋、完成提示、暂停、继续、重置，以及手机尺寸布局。
-- **已通过 GitHub Actions 的完整 iOS / watchOS 模拟器 SDK 未签名构建。** [查看首版构建记录](https://github.com/Mars-1010/snowglobe-watch/actions/runs/46667714667)。制作本原型的机器未安装完整 Xcode，尚未在模拟器内运行，也未完成签名安装或真机通信验证。
+- **已通过 GitHub Actions 的完整 iOS / watchOS 模拟器 SDK 未签名构建。** [查看首版构建记录](https://github.com/Mars-1010/snowglobe-watch/actions/runs/46667714667)。尚未完成原生模拟器内试玩、签名真机安装和手表通信验证。
 - SceneKit 用于快速验证 iPhone 原型。Apple 已在新 SDK 中弃用 SceneKit；后续正式渲染实现应评估迁移 RealityKit。手表只运行控制界面和传感器采样，不渲染 3D 世界。
 - 当前没有 Mac 原生接收器、联网多人、音效或跨设备存档。
 
@@ -78,9 +80,7 @@ GitHub Actions 会执行以上检查与未签名构建，实际结果见仓库�
 
 ## 下一步
 
-- 真机校准：检查输入延迟、手腕舒适度、不同佩戴方向及断连恢复。
-- 加入音效、更多有记忆点的彩蛋和原创美术资源。
-- 增加 Mac 接收器，让 Apple Watch 控制电脑地图。
+先按 [游戏开发流程](docs/game-plan.md) 确认核心玩法，再用键盘或触屏原型验收第一分钟的操控与探索。后续分别完善原创美术与音效、接入真实手表、测试和发布；各阶段完成标准见流程文档。
 
 参考项目见 [docs/references.md](docs/references.md)，消息和输入行为见 [docs/development.md](docs/development.md)。欢迎通过 Issues 反馈玩法、设备型号与操作手感。
 
