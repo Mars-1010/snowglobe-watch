@@ -82,6 +82,6 @@ GitHub Actions 会执行以上检查与未签名构建，实际结果见仓库�
 
 先按 [游戏开发流程](docs/game-plan.md) 确认核心玩法，再用键盘或触屏原型验收第一分钟的操控与探索。后续分别完善原创美术与音效、接入真实手表、测试和发布；各阶段完成标准见流程文档。
 
-参考项目见 [docs/references.md](docs/references.md)，消息和输入行为见 [docs/development.md](docs/development.md)。欢迎通过 Issues 反馈玩法、设备型号与操作手感。
+美术标杆与样片标准见 [docs/art-direction.md](docs/art-direction.md)，参考项目见 [docs/references.md](docs/references.md)，消息和输入行为见 [docs/development.md](docs/development.md)。欢迎通过 Issues 反馈玩法、设备型号与操作手感。
 
 项目代码采用 [MIT License](LICENSE)。Three.js 的许可保留在 `Preview/vendor/LICENSE`，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
